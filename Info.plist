@@ -1,0 +1,11 @@
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>FernoEyeDX</string>
+<key>CFBundleIdentifier</key><string>org.fernoarcade.FernoEyeDX</string>
+<key>CFBundleName</key><string>FernoEye DX</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>5</string>
+<key>NSCameraUsageDescription</key><string>Display live video from your PlayStation Eye.</string>
+<key>CFBundleShortVersionString</key><string>0.5.0</string>
+<key>CFBundleIconFile</key><string>Icon</string>
+<key>NSHumanReadableCopyright</key><string>FernoArcade • PS3EYEDriver contributors • GPL v2</string>
+</dict></plist>
