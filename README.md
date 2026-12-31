@@ -5,6 +5,10 @@
 
 Use a PlayStation Eye as a webcam on Apple silicon. FernoEye reads RGB video over USB and feeds the existing OBS Virtual Camera extension through Core Media I/O. OBS Studio can stay closed. The camera still appears as **OBS Virtual Camera**.
 
+## Thanks to CeeJayDK
+
+[CeeJayDK’s PS3 Eye for Windows](https://github.com/CeeJayDK/PS3Eye-for-Windows) inspired us to plug a PlayStation Eye into an M1 Mac and see if we could use it in FaceTime. It worked! We built FernoEye DX independently on [inspirit’s PS3EYEDriver](https://github.com/inspirit/PS3EYEDriver). If you’re on Windows, check out CeeJayDK’s project.
+
 ## Build locally
 Install Apple Command Line Tools, Homebrew, Python 3 and libusb. Run these commands in Terminal.
 
@@ -39,6 +43,6 @@ This activates the camera and tests six modes without saving images. Share only 
 [Open an issue](https://github.com/FernoArcade/FernoEye-DX/issues) with your hardware and test results. Reports about other Mac models, OBS versions and video apps are especially useful. For a code change, open a focused pull request with a short description of the problem and the checks you ran. Distinguish USB capture tests from a live preview in a receiving app.
 
 ## Credits and licensing
-Based on [inspirit/PS3EYEDriver](https://github.com/inspirit/PS3EYEDriver/tree/fe03494e648d0bf2aaa77869e5b50965e2e23620) and the Linux OV534 driver. See DRIVER-NOTICES.txt. Local changes add a timed frame read and revise USB transfer shutdown. [CeeJayDK's Windows project](https://github.com/CeeJayDK/PS3Eye-for-Windows) inspired this Mac app. [OBS virtual camera implementation](https://github.com/obsproject/obs-studio/tree/master/plugins/mac-virtualcam) informed the bridge. OBS is installed separately. No affiliation with Sony or OBS.
+Based on [inspirit/PS3EYEDriver](https://github.com/inspirit/PS3EYEDriver/tree/fe03494e648d0bf2aaa77869e5b50965e2e23620) and the Linux OV534 driver. See DRIVER-NOTICES.txt. Local changes add a timed frame read and revise USB transfer shutdown. [OBS virtual camera implementation](https://github.com/obsproject/obs-studio/tree/master/plugins/mac-virtualcam) informed the bridge. OBS is installed separately. No affiliation with Sony or OBS.
 
 FernoEye DX is licensed under the [GNU General Public License, version 2 only](LICENSE) (SPDX identifier `GPL-2.0-only`). Copyright © 2026 FernoArcade for the original contributions. Upstream components retain their own notices and terms. See [driver credits and notices](DRIVER-NOTICES.txt). The build links [libusb](https://github.com/libusb/libusb) dynamically under its own LGPL terms.
